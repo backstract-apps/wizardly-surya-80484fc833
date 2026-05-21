@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: wizardly-surya-80484fc833-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: wizardly-surya-80484fc833
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
